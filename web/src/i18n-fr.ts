@@ -45,7 +45,7 @@ export const UI_FR: ReadonlyMap<string, string> = new Map<string, string>([
   ["No modules match your current search or filter criteria.", "Aucun module ne correspond à votre recherche ou à vos filtres."],
   ["activities", "activités"],
   ["CYBERPRESS v4.2 · OPEN-SOURCE ACADEMY · 100% FREE · 0 PAYWALL", "CYBERPRESS v4.2 · ACADÉMIE OPEN-SOURCE · 100 % GRATUIT · 0 PAYWALL"],
-  ["All 21 Modules, <strong>Cold Boot 3D Hardware Lab (7+3)</strong>, <strong>6 Interactive View Sites</strong>, <strong>3-Column Echo AI Mentor</strong> &amp; SOC Simulators are 100% unlocked with zero hourly limits!", "Les 21 modules, le <strong>Lab matériel 3D Cold Boot (7+3)</strong>, les <strong>6 View Sites interactifs</strong>, le <strong>mentor IA Echo à 3 colonnes</strong> et les simulateurs SOC sont 100 % débloqués, sans aucune limite horaire !"],
+  ["All 21 Modules, <strong>Cold Boot 3D Hardware Lab (7+3)</strong>, <strong>6 Interactive View Sites</strong>, <strong>3-Column Echo AI Mentor</strong> &amp; SOC Simulators are 100% unlocked with zero hourly limits!", "Les 21 modules, le <strong>Lab matériel 3D Cold Boot (7+3)</strong>, les <strong>6 View Sites interactifs</strong>, le <strong>mentor IA Echo à 3 colonnes</strong> et les simulateurs SOC sont 100 % débloqués, sans aucune limite horaire\u00a0!"],
   ["CONTINUE MODULE", "CONTINUER LE MODULE"],
   ["3D COLD BOOT LAB (7+3)", "LAB 3D COLD BOOT (7+3)"],
   ["5-MIN REWIND RECAP", "RÉVISION EXPRESS 5 MIN"],
